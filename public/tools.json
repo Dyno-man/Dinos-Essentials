@@ -6,7 +6,7 @@
       "url": "https://speed-reader.dinosessentials.xyz",
       "healthCheckUrl": "https://speed-reader.dinosessentials.xyz",
       "category": "productivity",
-      "status": "unknown"
+      "status": "online"
     },
     {
       "name": "Receipt Finance Tracker",
@@ -14,7 +14,7 @@
       "url": "https://finance.dinosessentials.xyz",
       "healthCheckUrl": "https://finance.dinosessentials.xyz",
       "category": "finance",
-      "status": "unknown"
+      "status": "online"
     }
   ]
 }
