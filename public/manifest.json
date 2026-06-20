@@ -1,0 +1,17 @@
+{
+  "name": "Dinos-Essentials",
+  "short_name": "Dinos",
+  "description": "Small tools, real use — no bloat, no fluff",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fafaf9",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/dino-logo.png",
+      "sizes": "120x120",
+      "type": "image/png"
+    }
+  ]
+}

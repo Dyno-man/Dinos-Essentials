@@ -1,0 +1,20 @@
+{
+  "tools": [
+    {
+      "name": "SpeedReader",
+      "description": "Read 2-3x faster with RSVP technology — no bloat, no sign-up.",
+      "url": "https://speed-reader.dinosessentials.xyz",
+      "healthCheckUrl": "https://speed-reader.dinosessentials.xyz",
+      "category": "productivity",
+      "status": "unknown"
+    },
+    {
+      "name": "Receipt Finance Tracker",
+      "description": "Self-hosted receipt ingestion and spending analytics — upload photos, track every dollar.",
+      "url": "https://finance.dinosessentials.xyz",
+      "healthCheckUrl": "https://finance.dinosessentials.xyz",
+      "category": "finance",
+      "status": "unknown"
+    }
+  ]
+}
